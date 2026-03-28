@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: Config-Server
+
+  profiles:
+    active: native
+
+  cloud:
+    config:
+      server:
+        native:
+          search-locations:
+            - file:/config-repo
+            - file:/config-repo/platform
+            - file:/config-repo/services
+
+server:
+  port: 9000
